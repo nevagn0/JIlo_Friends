@@ -1,0 +1,26 @@
+﻿services:
+  database:
+    image: postgres:17
+    environment:
+      - POSTGRES_USER=developer
+      - POSTGRES_DB=auth
+      - POSTGRES_PASSWORD=auth
+    ports:
+      - "5435:5432"
+    volumes:
+      - database.volume:/var/lib/postgresql/data
+  
+  auth.service:
+    image: auth.service:latest
+    build:
+      context: .
+      dockerfile: Jilo_Auth/Dockerfile
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_HTTP_PORTS=8080
+    ports:
+      - "8080:8080"
+    depends_on:
+      - database
+volumes:
+  database.volume:

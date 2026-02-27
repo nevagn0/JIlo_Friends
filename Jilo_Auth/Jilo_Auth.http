@@ -1,0 +1,6 @@
+@Jilo_Auth_HostAddress = http://localhost:5039
+
+GET {{Jilo_Auth_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
