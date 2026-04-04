@@ -32,10 +32,12 @@ namespace Jilo_Auth.Infrastructure.Migrations
                         .HasDefaultValueSql("uuid_generate_v4()");
 
                     b.Property<string>("Email")
-                        .IsRequired()
                         .HasMaxLength(100)
                         .HasColumnType("character varying(100)")
                         .HasColumnName("email");
+
+                    b.Property<int?>("GreenFlag")
+                        .HasColumnType("integer");
 
                     b.Property<string>("HashedPassword")
                         .IsRequired()
@@ -57,6 +59,9 @@ namespace Jilo_Auth.Infrastructure.Migrations
                         .IsRequired()
                         .HasColumnType("text")
                         .HasColumnName("PhoneNumber");
+
+                    b.Property<int?>("RedFlag")
+                        .HasColumnType("integer");
 
                     b.HasKey("Id");
 

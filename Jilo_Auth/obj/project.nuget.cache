@@ -1,9 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "Hf+iR+lzyOg=",
+  "dgSpecHash": "uNzHz6iPMsk=",
   "success": true,
-  "projectFilePath": "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj",
+  "projectFilePath": "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj",
   "expectedPackageFiles": [
+    "C:\\Users\\shind\\.nuget\\packages\\bcrypt.net-next\\4.1.0\\bcrypt.net-next.4.1.0.nupkg.sha512",
     "C:\\Users\\shind\\.nuget\\packages\\humanizer.core\\2.14.1\\humanizer.core.2.14.1.nupkg.sha512",
     "C:\\Users\\shind\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.0\\microsoft.aspnetcore.openapi.9.0.0.nupkg.sha512",
     "C:\\Users\\shind\\.nuget\\packages\\microsoft.bcl.asyncinterfaces\\7.0.0\\microsoft.bcl.asyncinterfaces.7.0.0.nupkg.sha512",
@@ -64,10 +65,10 @@
     {
       "code": "NU1608",
       "level": "Warning",
-      "message": "Detected package version outside of dependency constraint: Npgsql.EntityFrameworkCore.PostgreSQL 9.0.0-rc.1 requires Microsoft.EntityFrameworkCore (= 9.0.0-rc.1.24451.1) but version Microsoft.EntityFrameworkCore 9.0.0 was resolved.",
-      "projectPath": "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj",
+      "message": "Версия обнаруженного пакета нарушает ограничение зависимости: Npgsql.EntityFrameworkCore.PostgreSQL 9.0.0-rc.1 требуется Microsoft.EntityFrameworkCore (= 9.0.0-rc.1.24451.1), но в результате разрешения получена версия Microsoft.EntityFrameworkCore 9.0.0.",
+      "projectPath": "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj",
       "warningLevel": 1,
-      "filePath": "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj",
+      "filePath": "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj",
       "libraryId": "Microsoft.EntityFrameworkCore",
       "targetGraphs": [
         "net9.0"

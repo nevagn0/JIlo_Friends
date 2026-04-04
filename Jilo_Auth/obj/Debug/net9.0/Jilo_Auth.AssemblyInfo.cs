@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Jilo_Auth")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+560ac175c2f51e4cdafb484ff80bb370927fde04")]
 [assembly: System.Reflection.AssemblyProductAttribute("Jilo_Auth")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Jilo_Auth")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

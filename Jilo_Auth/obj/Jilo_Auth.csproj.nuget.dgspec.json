@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj": {}
+    "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj": {}
   },
   "projects": {
-    "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj": {
+    "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj",
+        "projectUniqueName": "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj",
         "projectName": "Jilo_Auth",
-        "projectPath": "D:\\Jilo_Auth\\Jilo_Auth\\Jilo_Auth.csproj",
+        "projectPath": "D:\\Jilo_Auth\\Jilo_auth\\Jilo_Auth.csproj",
         "packagesPath": "C:\\Users\\shind\\.nuget\\packages\\",
-        "outputPath": "D:\\Jilo_Auth\\Jilo_Auth\\obj\\",
+        "outputPath": "D:\\Jilo_Auth\\Jilo_auth\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\shind\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -44,6 +44,10 @@
         "net9.0": {
           "targetAlias": "net9.0",
           "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.1.0, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[9.0.0, )"
